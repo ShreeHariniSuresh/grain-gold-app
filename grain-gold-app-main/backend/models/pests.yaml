@@ -1,0 +1,1121 @@
+rice leaf roller:
+  cause: "Larvae roll rice leaves into tubes and feed inside, reducing photosynthesis."
+  treatment:
+    - "Spray Chlorantraniliprole or Flubendiamide at early infestation stage."
+    - "Release Trichogramma parasitoids for biological control."
+    - "Clip and destroy rolled leaves containing larvae."
+  prevention:
+    - "Avoid excessive nitrogen fertilizer."
+    - "Maintain proper plant spacing for airflow."
+    - "Monitor fields weekly during vegetative stage."
+
+rice leaf caterpillar:
+  cause: "Caterpillars feed openly on rice leaves causing defoliation and yield loss."
+  treatment:
+    - "Apply recommended contact insecticide such as Lambda-cyhalothrin."
+    - "Handpick larvae in small fields during early stages."
+    - "Use light traps to reduce adult moth population."
+  prevention:
+    - "Deep plough after harvest to destroy pupae."
+    - "Encourage natural predators like birds and spiders."
+    - "Maintain field sanitation after harvest."
+
+paddy stem maggot:
+  cause: "Larvae bore into rice stems causing dead hearts and poor tillering."
+  treatment:
+    - "Apply systemic insecticide such as Carbofuran granules."
+    - "Remove and destroy infested tillers."
+    - "Maintain recommended water levels."
+  prevention:
+    - "Timely sowing to escape peak infestation."
+    - "Avoid late transplanting."
+    - "Use resistant rice varieties."
+
+asiatic rice borer:
+  cause: "Larvae bore into rice stems causing white heads and yield loss."
+  treatment:
+    - "Apply Cartap hydrochloride or Chlorantraniliprole."
+    - "Install pheromone traps to monitor moth population."
+    - "Remove and destroy affected stems."
+  prevention:
+    - "Balanced fertilizer application."
+    - "Field sanitation after harvest."
+    - "Use light traps during adult emergence."
+
+yellow rice borer:
+  cause: "Stem boring larvae cause dead hearts in vegetative stage and white heads at maturity."
+  treatment:
+    - "Apply granular insecticide at base of plants."
+    - "Release egg parasitoids for control."
+    - "Maintain shallow water level after application."
+  prevention:
+    - "Destroy stubbles after harvest."
+    - "Avoid continuous rice cropping."
+    - "Adopt synchronized planting."
+
+rice gall midge:
+  cause: "Larvae attack growing points causing silver shoots and failure of panicle formation."
+  treatment:
+    - "Apply systemic insecticide at early infestation."
+    - "Remove and destroy silver shoots."
+    - "Drain and reflood fields as required."
+  prevention:
+    - "Use resistant rice varieties."
+    - "Early planting to escape infestation."
+    - "Maintain proper drainage."
+
+rice Stemfly:
+  cause: "Larvae feed inside rice stems leading to dead heart symptoms."
+  treatment:
+    - "Apply recommended systemic insecticide."
+    - "Clip and destroy affected tillers."
+    - "Maintain proper nutrient balance."
+  prevention:
+    - "Timely sowing."
+    - "Avoid excessive nitrogen use."
+    - "Monitor crop at early growth stage."
+
+brown plant hopper:
+  cause: "Sucks sap from rice plants causing hopper burn and plant drying."
+  treatment:
+    - "Spray Imidacloprid or Buprofezin at recommended dose."
+    - "Avoid spraying broad-spectrum insecticides unnecessarily."
+    - "Maintain proper drainage to reduce humidity."
+  prevention:
+    - "Avoid excessive nitrogen fertilizer."
+    - "Maintain optimum plant spacing."
+    - "Encourage natural enemies like spiders."
+
+white backed plant hopper:
+  cause: "Sap-sucking pest causing yellowing, stunted growth and hopper burn."
+  treatment:
+    - "Apply Thiamethoxam or Buprofezin."
+    - "Remove heavily infested plants."
+    - "Use light traps for monitoring."
+  prevention:
+    - "Balanced fertilizer application."
+    - "Avoid water stagnation."
+    - "Regular field scouting."
+
+small brown plant hopper:
+  cause: "Feeds on plant sap and transmits viral diseases in rice."
+  treatment:
+    - "Spray systemic insecticide during early infestation."
+    - "Use seed treatment with recommended insecticide."
+    - "Control weeds that act as alternate hosts."
+  prevention:
+    - "Use virus-resistant varieties."
+    - "Timely planting."
+    - "Maintain field hygiene."
+
+rice water weevil:
+  cause: "Larvae feed on rice roots under flooded conditions, reducing plant vigor and yield."
+  treatment:
+    - "Apply Chlorantraniliprole or recommended granular insecticide."
+    - "Drain field temporarily to reduce larval survival."
+    - "Use seed treatment insecticide before sowing."
+  prevention:
+    - "Avoid early flooding immediately after transplanting."
+    - "Use resistant rice varieties where available."
+    - "Monitor fields regularly during early growth."
+
+rice leafhopper:
+  cause: "Sap-sucking insect that weakens plants and transmits viral diseases."
+  treatment:
+    - "Spray Imidacloprid or Thiamethoxam at recommended dose."
+    - "Remove heavily infested leaves."
+    - "Control weeds acting as alternate hosts."
+  prevention:
+    - "Use disease-resistant varieties."
+    - "Maintain balanced fertilization."
+    - "Regular field inspection."
+
+grain spreader thrips:
+  cause: "Thrips feed on developing grains causing shriveled and poor-quality seeds."
+  treatment:
+    - "Spray Spinosad or recommended insecticide."
+    - "Apply neem oil spray during early infestation."
+    - "Use sticky traps to monitor population."
+  prevention:
+    - "Maintain proper irrigation management."
+    - "Avoid overcrowding of plants."
+    - "Field sanitation after harvest."
+
+rice shell pest:
+  cause: "Feeds on outer grain shell affecting grain quality."
+  treatment:
+    - "Apply appropriate contact insecticide during early infestation."
+    - "Use light traps to monitor adults."
+    - "Remove heavily damaged panicles."
+  prevention:
+    - "Maintain proper field hygiene."
+    - "Avoid late harvesting."
+    - "Balanced nutrient application."
+
+grub:
+  cause: "Soil-dwelling larvae feed on roots causing wilting and plant death."
+  treatment:
+    - "Apply soil insecticide such as Chlorpyrifos."
+    - "Flood field to expose larvae to predators."
+    - "Handpick larvae in small plots."
+  prevention:
+    - "Deep ploughing to expose grubs."
+    - "Avoid excessive organic manure attracting beetles."
+    - "Crop rotation."
+
+mole cricket:
+  cause: "Damages roots and seedlings by burrowing in soil."
+  treatment:
+    - "Apply soil insecticide bait."
+    - "Flood field temporarily to reduce activity."
+    - "Use light traps to reduce adult population."
+  prevention:
+    - "Maintain proper drainage."
+    - "Remove weeds and crop residues."
+    - "Deep ploughing before planting."
+
+wireworm:
+  cause: "Larvae of click beetles feed on seeds and roots causing poor germination."
+  treatment:
+    - "Use seed treatment with recommended insecticide."
+    - "Apply soil insecticide before sowing."
+    - "Remove infested plants."
+  prevention:
+    - "Crop rotation."
+    - "Deep ploughing to expose larvae."
+    - "Avoid planting in heavily infested fields."
+
+white margined moth:
+  cause: "Larvae feed on leaves causing defoliation."
+  treatment:
+    - "Apply Bacillus thuringiensis (Bt) spray."
+    - "Use recommended contact insecticide."
+    - "Handpick larvae in early stages."
+  prevention:
+    - "Install light traps."
+    - "Encourage natural predators."
+    - "Field sanitation after harvest."
+
+black cutworm:
+  cause: "Cuts seedlings at soil level leading to plant loss."
+  treatment:
+    - "Apply soil insecticide at base of plants."
+    - "Use poison bait during evening hours."
+    - "Replant damaged areas promptly."
+  prevention:
+    - "Deep plough before sowing."
+    - "Remove weeds before planting."
+    - "Regular night inspection."
+
+large cutworm:
+  cause: "Larvae feed at night and cut young plants near soil surface."
+  treatment:
+    - "Apply recommended soil insecticide."
+    - "Use bait traps to control larvae."
+    - "Handpick during early infestation."
+  prevention:
+    - "Maintain clean field before planting."
+    - "Deep ploughing to expose pupae."
+    - "Avoid excessive organic residues."
+
+yellow cutworm:
+  cause: "Larvae cut seedlings at soil level and feed on young plants at night."
+  treatment:
+    - "Apply soil insecticide such as Chlorpyrifos at base of plants."
+    - "Use poison bait during evening hours."
+    - "Handpick larvae during early infestation."
+  prevention:
+    - "Deep plough field before sowing."
+    - "Remove weeds before planting."
+    - "Regular night inspection during early growth."
+
+red spider:
+  cause: "Mites suck sap from leaves causing yellowing, bronzing and reduced photosynthesis."
+  treatment:
+    - "Spray recommended acaricide such as Abamectin."
+    - "Use neem oil spray at early infestation."
+    - "Remove heavily infested leaves."
+  prevention:
+    - "Maintain proper irrigation to reduce dryness."
+    - "Avoid excessive pesticide use that kills predators."
+    - "Encourage natural predators like lady beetles."
+
+corn borer:
+  cause: "Larvae bore into stems and cobs causing structural damage and yield loss."
+  treatment:
+    - "Apply Chlorantraniliprole or Spinosad during early larval stage."
+    - "Release Trichogramma parasitoids."
+    - "Destroy infested stalks after harvest."
+  prevention:
+    - "Crop rotation."
+    - "Timely planting."
+    - "Field sanitation after harvest."
+
+army worm:
+  cause: "Larvae feed in groups and defoliate crops rapidly."
+  treatment:
+    - "Spray Lambda-cyhalothrin or recommended insecticide."
+    - "Use Bacillus thuringiensis (Bt) spray."
+    - "Install pheromone traps for monitoring."
+  prevention:
+    - "Regular scouting during early growth."
+    - "Deep ploughing after harvest."
+    - "Maintain balanced fertilization."
+
+aphids:
+  cause: "Sap-sucking insects that cause curling of leaves and transmit viral diseases."
+  treatment:
+    - "Spray Imidacloprid or Thiamethoxam."
+    - "Use neem oil spray."
+    - "Wash off aphids with strong water spray in small plots."
+  prevention:
+    - "Encourage natural predators like ladybirds."
+    - "Remove infested plant parts early."
+    - "Avoid excessive nitrogen fertilization."
+
+potosiabre vitarsis:
+  cause: "Adult beetles feed on flowers and fruits causing damage and yield loss."
+  treatment:
+    - "Handpick beetles in early morning."
+    - "Use light traps to reduce adult population."
+    - "Apply recommended contact insecticide if infestation is severe."
+  prevention:
+    - "Maintain orchard sanitation."
+    - "Destroy damaged fruits."
+    - "Regular monitoring during flowering stage."
+
+peach borer:
+  cause: "Larvae bore into stems and trunks causing weakening and dieback."
+  treatment:
+    - "Apply trunk spray with recommended insecticide."
+    - "Insert wire to kill larvae inside tunnels."
+    - "Seal entry holes with suitable paste."
+  prevention:
+    - "Maintain tree health through proper pruning."
+    - "Remove and destroy infested branches."
+    - "Monitor trunk area regularly."
+
+english grain aphid:
+  cause: "Feeds on wheat heads and reduces grain filling."
+  treatment:
+    - "Spray systemic insecticide during early infestation."
+    - "Use neem-based spray in mild infestation."
+    - "Encourage natural predators."
+  prevention:
+    - "Regular field inspection during heading stage."
+    - "Balanced fertilizer application."
+    - "Use resistant wheat varieties."
+
+green bug:
+  cause: "Sap-sucking pest causing yellow streaks and reduced plant vigor."
+  treatment:
+    - "Apply recommended systemic insecticide."
+    - "Remove heavily infested plants."
+    - "Use neem oil spray."
+  prevention:
+    - "Monitor crop regularly."
+    - "Maintain field hygiene."
+    - "Avoid excessive nitrogen fertilizer."
+
+bird cherry-oataphid:
+  cause: "Feeds on cereal crops and transmits viral diseases."
+  treatment:
+    - "Apply Thiamethoxam or Imidacloprid."
+    - "Use seed treatment insecticide."
+    - "Control weeds that act as alternate hosts."
+  prevention:
+    - "Early planting to avoid peak infestation."
+    - "Use resistant cereal varieties."
+    - "Maintain proper crop spacing."
+
+wheat blossom midge:
+  cause: "Larvae feed on developing wheat kernels reducing grain quality and yield."
+  treatment:
+    - "Apply insecticide during early flowering stage."
+    - "Monitor adult emergence using pheromone traps."
+    - "Harvest promptly to reduce larval damage."
+  prevention:
+    - "Early sowing to escape peak infestation."
+    - "Crop rotation."
+    - "Regular monitoring during heading stage."
+
+penthaleus major:
+  cause: "Mites feed on leaves causing silvering and reduced growth."
+  treatment:
+    - "Spray recommended acaricide such as Abamectin."
+    - "Use sulfur-based spray if infestation is mild."
+    - "Improve irrigation to reduce mite stress."
+  prevention:
+    - "Avoid water stress in crops."
+    - "Encourage natural predators."
+    - "Field sanitation after harvest."
+
+longlegged spider mite:
+  cause: "Sap-sucking mites cause yellow spots and leaf drying."
+  treatment:
+    - "Apply recommended acaricide."
+    - "Use neem oil spray."
+    - "Remove heavily infested leaves."
+  prevention:
+    - "Maintain proper irrigation."
+    - "Avoid excessive pesticide use."
+    - "Monitor crop regularly."
+
+wheat phloeothrips:
+  cause: "Thrips feed on wheat leaves causing streaking and reduced photosynthesis."
+  treatment:
+    - "Spray Spinosad or recommended insecticide."
+    - "Apply insecticide during early infestation."
+    - "Use sticky traps for monitoring."
+  prevention:
+    - "Balanced fertilizer application."
+    - "Maintain field hygiene."
+    - "Monitor during early growth stage."
+
+wheat sawfly:
+  cause: "Larvae bore into wheat stems causing lodging and yield loss."
+  treatment:
+    - "Use recommended insecticide at egg-laying stage."
+    - "Harvest early to prevent larval maturity."
+    - "Destroy infested stubble after harvest."
+  prevention:
+    - "Use solid stem wheat varieties."
+    - "Crop rotation."
+    - "Deep ploughing after harvest."
+
+cerodonta denticornis:
+  cause: "Leaf miner larvae create tunnels inside leaves reducing photosynthesis."
+  treatment:
+    - "Apply systemic insecticide during early infestation."
+    - "Remove and destroy mined leaves."
+    - "Use neem oil spray in mild cases."
+  prevention:
+    - "Regular monitoring."
+    - "Avoid excessive nitrogen fertilizer."
+    - "Maintain proper plant spacing."
+
+beet fly:
+  cause: "Larvae mine leaves causing reduced leaf area and plant vigor."
+  treatment:
+    - "Spray recommended insecticide at early larval stage."
+    - "Remove and destroy infested leaves."
+    - "Use sticky traps to monitor adults."
+  prevention:
+    - "Crop rotation."
+    - "Field sanitation."
+    - "Early sowing."
+
+flea beetle:
+  cause: "Adult beetles chew small holes in leaves affecting plant growth."
+  treatment:
+    - "Apply contact insecticide during heavy infestation."
+    - "Use neem oil spray."
+    - "Install sticky traps."
+  prevention:
+    - "Remove weeds that host beetles."
+    - "Use row covers during early growth."
+    - "Maintain field hygiene."
+
+cabbage army worm:
+  cause: "Larvae feed on cabbage leaves causing severe defoliation."
+  treatment:
+    - "Spray Bacillus thuringiensis (Bt)."
+    - "Apply recommended insecticide at early stage."
+    - "Handpick larvae in small plots."
+  prevention:
+    - "Install pheromone traps."
+    - "Crop rotation."
+    - "Field sanitation."
+
+beet army worm:
+  cause: "Larvae feed on leaves and cause significant defoliation."
+  treatment:
+    - "Spray Spinosad or Chlorantraniliprole."
+    - "Use light traps to reduce adult moths."
+    - "Remove heavily infested leaves."
+  prevention:
+    - "Regular field scouting."
+    - "Deep ploughing after harvest."
+    - "Avoid excessive nitrogen fertilizer."
+
+Beet spot flies:
+  cause: "Larvae feed on beet leaves causing spotting and reduced photosynthesis."
+  treatment:
+    - "Apply recommended contact insecticide during early infestation."
+    - "Remove and destroy infested leaves."
+    - "Use sticky traps to monitor adult flies."
+  prevention:
+    - "Maintain proper field sanitation."
+    - "Avoid overcrowding of plants."
+    - "Regular crop inspection."
+
+meadow moth:
+  cause: "Larvae feed on leaves and stems causing defoliation and plant weakening."
+  treatment:
+    - "Spray Bacillus thuringiensis (Bt) during early larval stage."
+    - "Apply recommended insecticide if infestation is severe."
+    - "Use light traps to reduce adult moth population."
+  prevention:
+    - "Deep ploughing after harvest."
+    - "Remove crop residues."
+    - "Monitor during vegetative growth stage."
+
+beet weevil:
+  cause: "Larvae feed on roots while adults damage leaves."
+  treatment:
+    - "Apply soil insecticide before sowing."
+    - "Spray contact insecticide for adult beetles."
+    - "Handpick adults in small fields."
+  prevention:
+    - "Crop rotation."
+    - "Deep ploughing to expose larvae."
+    - "Maintain field hygiene."
+
+sericaorient alismots chulsky:
+  cause: "Larvae feed on plant roots causing stunted growth."
+  treatment:
+    - "Apply soil insecticide at recommended dose."
+    - "Flood field temporarily to reduce larval survival."
+    - "Remove severely damaged plants."
+  prevention:
+    - "Deep ploughing before planting."
+    - "Crop rotation."
+    - "Avoid excessive organic manure."
+
+alfalfa weevil:
+  cause: "Larvae feed on alfalfa leaves reducing forage quality."
+  treatment:
+    - "Apply recommended insecticide at early larval stage."
+    - "Harvest early if infestation is heavy."
+    - "Encourage natural predators."
+  prevention:
+    - "Early cutting of alfalfa."
+    - "Crop monitoring during spring."
+    - "Field sanitation after harvest."
+
+flax budworm:
+  cause: "Larvae feed on flax buds and developing flowers."
+  treatment:
+    - "Spray recommended insecticide during bud stage."
+    - "Use pheromone traps for monitoring."
+    - "Remove infested plant parts."
+  prevention:
+    - "Timely planting."
+    - "Crop rotation."
+    - "Field inspection during flowering stage."
+
+alfalfa plant bug:
+  cause: "Sap-sucking insect that damages buds and reduces seed production."
+  treatment:
+    - "Apply systemic insecticide during early infestation."
+    - "Use neem oil spray in mild cases."
+    - "Encourage natural predators."
+  prevention:
+    - "Regular field scouting."
+    - "Balanced fertilizer application."
+    - "Remove weeds around field."
+
+tarnished plant bug:
+  cause: "Feeds on buds and flowers causing deformities and yield loss."
+  treatment:
+    - "Spray recommended insecticide during flowering stage."
+    - "Use sticky traps to monitor population."
+    - "Remove infested plant parts."
+  prevention:
+    - "Field sanitation."
+    - "Control nearby weeds."
+    - "Regular crop inspection."
+
+Locustoidea:
+  cause: "Grasshopper species that feed on leaves and stems causing rapid defoliation."
+  treatment:
+    - "Apply recommended contact insecticide."
+    - "Use bait formulation for control."
+    - "Destroy egg pods in soil."
+  prevention:
+    - "Regular monitoring during dry season."
+    - "Deep ploughing to expose eggs."
+    - "Maintain vegetation control around fields."
+
+lytta polita:
+  cause: "Blister beetle species feeding on leaves and flowers."
+  treatment:
+    - "Handpick beetles in early morning."
+    - "Apply recommended contact insecticide."
+    - "Use light traps to reduce adult population."
+  prevention:
+    - "Remove flowering weeds near crops."
+    - "Maintain field sanitation."
+    - "Monitor crop during flowering stage."
+
+legume blister beetle:
+  cause: "Adult beetles feed on legume flowers and leaves reducing yield."
+  treatment:
+    - "Handpick beetles during early morning."
+    - "Apply recommended contact insecticide."
+    - "Use light traps to reduce adult population."
+  prevention:
+    - "Remove flowering weeds near field."
+    - "Maintain field sanitation."
+    - "Monitor during flowering stage."
+
+blister beetle:
+  cause: "Feeds on leaves and flowers causing defoliation and crop damage."
+  treatment:
+    - "Apply recommended insecticide during heavy infestation."
+    - "Handpick beetles where feasible."
+    - "Use light traps to monitor adults."
+  prevention:
+    - "Control nearby weeds."
+    - "Deep ploughing after harvest."
+    - "Regular crop inspection."
+
+therioaphis maculata Buckton:
+  cause: "Aphid species that sucks sap from legumes causing yellowing and reduced growth."
+  treatment:
+    - "Spray systemic insecticide such as Imidacloprid."
+    - "Use neem oil spray in mild infestation."
+    - "Encourage natural predators like ladybirds."
+  prevention:
+    - "Balanced fertilizer application."
+    - "Regular scouting during vegetative stage."
+    - "Remove heavily infested plants."
+
+odontothrips loti:
+  cause: "Thrips feed on leaves and flowers causing distortion and yield loss."
+  treatment:
+    - "Apply Spinosad or recommended insecticide."
+    - "Use sticky traps for monitoring."
+    - "Spray neem oil during early infestation."
+  prevention:
+    - "Maintain proper irrigation."
+    - "Avoid overcrowding of plants."
+    - "Field sanitation."
+
+Thrips:
+  cause: "Small sap-sucking insects causing leaf curling and silvering."
+  treatment:
+    - "Spray recommended insecticide such as Spinosad."
+    - "Use neem oil spray."
+    - "Install blue sticky traps."
+  prevention:
+    - "Maintain proper irrigation."
+    - "Control weeds around field."
+    - "Monitor crop regularly."
+
+alfalfa seed chalcid:
+  cause: "Larvae develop inside seeds reducing seed quality and germination."
+  treatment:
+    - "Apply insecticide during flowering stage."
+    - "Harvest promptly to reduce larval development."
+    - "Destroy infested plant residues."
+  prevention:
+    - "Timely harvesting."
+    - "Crop rotation."
+    - "Field sanitation."
+
+Pieris canidia:
+  cause: "Caterpillars feed on crucifer leaves causing severe defoliation."
+  treatment:
+    - "Apply Bacillus thuringiensis (Bt)."
+    - "Spray recommended contact insecticide."
+    - "Handpick larvae in early stages."
+  prevention:
+    - "Install pheromone traps."
+    - "Remove crop residues after harvest."
+    - "Encourage natural predators."
+
+Apolygus lucorum:
+  cause: "Sap-sucking bug damaging buds and young fruits."
+  treatment:
+    - "Apply systemic insecticide during early infestation."
+    - "Use light traps to monitor adults."
+    - "Remove heavily infested plant parts."
+  prevention:
+    - "Maintain balanced fertilization."
+    - "Control weeds around field."
+    - "Regular crop inspection."
+
+Limacodidae:
+  cause: "Slug caterpillars feed on leaves causing defoliation."
+  treatment:
+    - "Spray recommended contact insecticide."
+    - "Handpick larvae where feasible."
+    - "Use biological control agents."
+  prevention:
+    - "Maintain field hygiene."
+    - "Encourage natural enemies."
+    - "Monitor crop during vegetative stage."
+
+Viteus vitifoliae:
+  cause: "Grape phylloxera feeding on roots causing gall formation and plant decline."
+  treatment:
+    - "Apply soil insecticide where recommended."
+    - "Use grafted resistant rootstocks."
+    - "Remove severely affected plants."
+  prevention:
+    - "Plant resistant rootstocks."
+    - "Avoid movement of infested soil."
+    - "Regular vineyard monitoring."
+
+Colomerus vitis:
+  cause: "Grape erineum mite feeding causes leaf blistering and reduced photosynthesis."
+  treatment:
+    - "Spray recommended acaricide such as Abamectin."
+    - "Apply sulfur spray during early infestation."
+    - "Remove heavily infested leaves."
+  prevention:
+    - "Prune and destroy affected plant parts."
+    - "Maintain proper vineyard hygiene."
+    - "Monitor during early growth stage."
+
+Brevipoalpus lewisi McGregor:
+  cause: "False spider mite feeding leads to leaf discoloration and fruit damage."
+  treatment:
+    - "Apply recommended acaricide."
+    - "Use neem oil spray during mild infestation."
+    - "Remove severely affected leaves."
+  prevention:
+    - "Avoid water stress."
+    - "Encourage natural predators."
+    - "Regular field monitoring."
+
+oides decempunctata:
+  cause: "Leaf beetle feeding causes holes and reduced leaf area."
+  treatment:
+    - "Spray recommended contact insecticide."
+    - "Handpick beetles during early infestation."
+    - "Use light traps to reduce adult population."
+  prevention:
+    - "Maintain field sanitation."
+    - "Remove crop residues."
+    - "Regular monitoring."
+
+Polyphagotars onemus latus:
+  cause: "Broad mite feeding causes leaf curling and distorted growth."
+  treatment:
+    - "Apply recommended acaricide."
+    - "Use sulfur-based spray."
+    - "Remove heavily infested plant parts."
+  prevention:
+    - "Maintain proper irrigation."
+    - "Avoid overcrowding."
+    - "Monitor crop during early stages."
+
+Pseudococcus comstocki Kuwana:
+  cause: "Mealybug infestation causes sap loss and sooty mold development."
+  treatment:
+    - "Apply systemic insecticide."
+    - "Use neem oil spray."
+    - "Introduce natural predators like lady beetles."
+  prevention:
+    - "Control ants that protect mealybugs."
+    - "Maintain orchard sanitation."
+    - "Regular inspection."
+
+parathrene regalis:
+  cause: "Stem-boring larvae weaken branches and reduce yield."
+  treatment:
+    - "Apply trunk spray with recommended insecticide."
+    - "Remove and destroy infested branches."
+    - "Seal entry holes after treatment."
+  prevention:
+    - "Prune regularly."
+    - "Maintain tree vigor."
+    - "Monitor trunk area frequently."
+
+Ampelophaga:
+  cause: "Larvae feed on grape leaves causing defoliation."
+  treatment:
+    - "Apply Bacillus thuringiensis (Bt)."
+    - "Spray recommended contact insecticide."
+    - "Handpick larvae in small vineyards."
+  prevention:
+    - "Install light traps."
+    - "Remove infested leaves."
+    - "Encourage natural predators."
+
+Lycorma delicatula:
+  cause: "Spotted lanternfly feeding reduces plant vigor and causes honeydew accumulation."
+  treatment:
+    - "Apply recommended systemic insecticide."
+    - "Destroy egg masses."
+    - "Use sticky bands on tree trunks."
+  prevention:
+    - "Remove egg masses during winter."
+    - "Avoid movement of infested materials."
+    - "Regular monitoring."
+
+Xylotrechus:
+  cause: "Wood-boring beetle larvae damage stems and trunks."
+  treatment:
+    - "Inject recommended insecticide into bore holes."
+    - "Remove heavily infested branches."
+    - "Seal holes after treatment."
+  prevention:
+    - "Maintain tree health."
+    - "Prune regularly."
+    - "Monitor trunk for signs of boring."
+
+Cicadella viridis:
+  cause: "Leafhopper feeding causes yellowing and reduces plant growth."
+  treatment:
+    - "Spray recommended systemic insecticide."
+    - "Use sticky traps."
+    - "Remove heavily infested plants."
+  prevention:
+    - "Control weeds."
+    - "Balanced fertilizer application."
+    - "Regular crop monitoring."
+
+Miridae:
+  cause: "Plant bugs that suck sap from leaves, buds and fruits causing deformities."
+  treatment:
+    - "Apply recommended systemic insecticide during early infestation."
+    - "Use light traps to monitor adult population."
+    - "Remove heavily damaged plant parts."
+  prevention:
+    - "Maintain field sanitation."
+    - "Control weeds around crops."
+    - "Regular crop scouting."
+
+Trialeurodes vaporariorum:
+  cause: "Greenhouse whitefly feeding causes leaf yellowing and honeydew accumulation."
+  treatment:
+    - "Spray Imidacloprid or recommended insecticide."
+    - "Use yellow sticky traps."
+    - "Introduce biological control agents like Encarsia formosa."
+  prevention:
+    - "Maintain proper ventilation."
+    - "Remove heavily infested leaves."
+    - "Avoid overcrowding of plants."
+
+Erythroneura apicalis:
+  cause: "Leafhopper feeding causes stippling and reduced photosynthesis."
+  treatment:
+    - "Apply recommended systemic insecticide."
+    - "Use sticky traps for monitoring."
+    - "Remove heavily infested leaves."
+  prevention:
+    - "Control weeds around crop."
+    - "Balanced fertilizer application."
+    - "Regular field inspection."
+
+Papilio xuthus:
+  cause: "Citrus swallowtail caterpillars feed on young leaves causing defoliation."
+  treatment:
+    - "Handpick larvae in small orchards."
+    - "Spray Bacillus thuringiensis (Bt)."
+    - "Apply recommended contact insecticide if infestation is severe."
+  prevention:
+    - "Encourage natural predators."
+    - "Monitor young citrus plants."
+    - "Maintain orchard hygiene."
+
+Panonchus citri McGregor:
+  cause: "Citrus red mite feeding causes leaf bronzing and fruit damage."
+  treatment:
+    - "Apply recommended acaricide."
+    - "Use sulfur spray in mild infestation."
+    - "Remove heavily infested leaves."
+  prevention:
+    - "Avoid water stress."
+    - "Encourage predatory mites."
+    - "Regular orchard monitoring."
+
+Phyllocoptes oleiverus ashmead:
+  cause: "Citrus rust mite feeding causes fruit russeting and reduced market value."
+  treatment:
+    - "Apply recommended acaricide."
+    - "Spray sulfur-based products."
+    - "Treat during early infestation stage."
+  prevention:
+    - "Monitor orchards regularly."
+    - "Maintain proper irrigation."
+    - "Balanced nutrient application."
+
+Icerya purchasi Maskell:
+  cause: "Cottony cushion scale feeding causes sap loss and sooty mold formation."
+  treatment:
+    - "Apply systemic insecticide."
+    - "Introduce biological control such as Vedalia beetle."
+    - "Prune and destroy infested branches."
+  prevention:
+    - "Control ant population."
+    - "Maintain orchard hygiene."
+    - "Regular inspection."
+
+Unaspis yanonensis:
+  cause: "Scale insect feeding weakens citrus plants and reduces fruit yield."
+  treatment:
+    - "Apply horticultural oil spray."
+    - "Use systemic insecticide if infestation is severe."
+    - "Prune heavily infested branches."
+  prevention:
+    - "Encourage natural predators."
+    - "Regular orchard monitoring."
+    - "Maintain proper plant spacing."
+
+Ceroplastes rubens:
+  cause: "Soft scale insect feeding causes sap loss and honeydew production."
+  treatment:
+    - "Apply horticultural oil during crawler stage."
+    - "Use systemic insecticide if needed."
+    - "Prune infested plant parts."
+  prevention:
+    - "Control ant population."
+    - "Maintain orchard sanitation."
+    - "Regular inspection."
+
+Chrysomphalus aonidum:
+  cause: "Armored scale insect feeding reduces plant vigor and fruit quality."
+  treatment:
+    - "Apply horticultural oil spray."
+    - "Use recommended systemic insecticide."
+    - "Remove severely infested branches."
+  prevention:
+    - "Encourage natural predators."
+    - "Maintain orchard hygiene."
+    - "Regular monitoring."
+
+Parlatoria zizyphus Lucus:
+  cause: "Armored scale insect that sucks sap from leaves and stems, weakening the plant."
+  treatment:
+    - "Apply horticultural oil spray during crawler stage."
+    - "Use systemic insecticide if infestation is severe."
+    - "Prune and destroy heavily infested branches."
+  prevention:
+    - "Encourage natural predators."
+    - "Maintain orchard sanitation."
+    - "Regular monitoring."
+
+Nipaecoccus vastalor:
+  cause: "Mealybug infestation causing sap loss and sooty mold development."
+  treatment:
+    - "Apply systemic insecticide."
+    - "Use neem oil spray."
+    - "Control ant population around plants."
+  prevention:
+    - "Maintain field hygiene."
+    - "Prune infested branches."
+    - "Regular orchard inspection."
+
+Aleurocanthus spiniferus:
+  cause: "Citrus blackfly feeding causes leaf yellowing and honeydew accumulation."
+  treatment:
+    - "Spray recommended insecticide during early infestation."
+    - "Use yellow sticky traps."
+    - "Introduce biological control agents."
+  prevention:
+    - "Maintain proper ventilation."
+    - "Remove heavily infested leaves."
+    - "Regular orchard monitoring."
+
+Tetradacus c Bactrocera minax:
+  cause: "Fruit fly larvae feed inside fruits causing internal damage and premature fruit drop."
+  treatment:
+    - "Install methyl eugenol traps."
+    - "Apply bait spray with recommended insecticide."
+    - "Destroy infested fruits."
+  prevention:
+    - "Collect and bury fallen fruits."
+    - "Use fruit bagging techniques."
+    - "Maintain orchard sanitation."
+
+Dacus dorsalis(Hendel):
+  cause: "Oriental fruit fly that lays eggs in fruits leading to larval damage."
+  treatment:
+    - "Install pheromone traps."
+    - "Apply protein bait spray."
+    - "Remove and destroy infested fruits."
+  prevention:
+    - "Field sanitation."
+    - "Use fruit covering methods."
+    - "Regular orchard inspection."
+
+Bactrocera tsuneonis:
+  cause: "Fruit fly species causing fruit rotting and yield loss."
+  treatment:
+    - "Install pheromone traps."
+    - "Apply bait insecticide spray."
+    - "Destroy fallen fruits."
+  prevention:
+    - "Regular orchard cleaning."
+    - "Use fruit bagging."
+    - "Monitor during fruiting stage."
+
+Prodenia litura:
+  cause: "Tobacco cutworm larvae feed on leaves causing severe defoliation."
+  treatment:
+    - "Spray Spinosad or recommended insecticide."
+    - "Use Bacillus thuringiensis (Bt)."
+    - "Install pheromone traps."
+  prevention:
+    - "Deep ploughing after harvest."
+    - "Remove crop residues."
+    - "Regular field scouting."
+
+Adristyrannus:
+  cause: "Beetle larvae feed on roots causing plant wilting."
+  treatment:
+    - "Apply soil insecticide before planting."
+    - "Remove severely damaged plants."
+    - "Improve drainage conditions."
+  prevention:
+    - "Crop rotation."
+    - "Deep ploughing."
+    - "Maintain field hygiene."
+
+Phyllocnistis citrella Stainton:
+  cause: "Citrus leaf miner larvae create tunnels in leaves reducing photosynthesis."
+  treatment:
+    - "Spray recommended systemic insecticide."
+    - "Apply neem oil during early infestation."
+    - "Prune heavily infested shoots."
+  prevention:
+    - "Avoid excessive nitrogen fertilization."
+    - "Encourage natural enemies."
+    - "Regular monitoring of young leaves."
+
+Toxoptera citricidus:
+  cause: "Brown citrus aphid feeding causes leaf curling and virus transmission."
+  treatment:
+    - "Apply systemic insecticide."
+    - "Use neem oil spray."
+    - "Remove heavily infested shoots."
+  prevention:
+    - "Encourage natural predators."
+    - "Maintain orchard sanitation."
+    - "Regular scouting."
+
+Toxoptera aurantii:
+  cause: "Black citrus aphid feeding causes leaf curling, stunted growth and virus transmission."
+  treatment:
+    - "Apply systemic insecticide such as Imidacloprid."
+    - "Use neem oil spray during early infestation."
+    - "Remove heavily infested shoots."
+  prevention:
+    - "Encourage natural predators like lady beetles."
+    - "Maintain orchard sanitation."
+    - "Regular crop monitoring."
+
+Aphis citricola Vander Goot:
+  cause: "Aphid feeding causes sap loss and deformation of young citrus leaves."
+  treatment:
+    - "Spray recommended systemic insecticide."
+    - "Apply neem oil for mild infestation."
+    - "Control ant population around trees."
+  prevention:
+    - "Balanced fertilizer application."
+    - "Encourage biological control agents."
+    - "Regular orchard inspection."
+
+Scirtothrips dorsalis Hood:
+  cause: "Thrips feeding causes leaf curling and fruit scarring."
+  treatment:
+    - "Apply Spinosad or recommended insecticide."
+    - "Use blue sticky traps."
+    - "Spray neem oil during early stage."
+  prevention:
+    - "Maintain proper irrigation."
+    - "Remove weeds around orchard."
+    - "Monitor during flowering and fruiting stages."
+
+Dasineura sp:
+  cause: "Gall midge larvae cause gall formation and deform plant tissues."
+  treatment:
+    - "Apply systemic insecticide at early infestation."
+    - "Prune and destroy affected plant parts."
+    - "Improve drainage conditions."
+  prevention:
+    - "Maintain field hygiene."
+    - "Avoid excessive nitrogen fertilizer."
+    - "Regular crop scouting."
+
+Lawana imitata Melichar:
+  cause: "Planthopper feeding reduces plant vigor and causes honeydew formation."
+  treatment:
+    - "Spray recommended systemic insecticide."
+    - "Use light traps for monitoring."
+    - "Remove heavily infested plants."
+  prevention:
+    - "Maintain balanced fertilization."
+    - "Avoid water stagnation."
+    - "Regular monitoring."
+
+Salurnis marginella Guerr:
+  cause: "Sap-sucking pest causing leaf yellowing and reduced growth."
+  treatment:
+    - "Apply recommended insecticide during early infestation."
+    - "Use neem oil spray."
+    - "Control alternate host weeds."
+  prevention:
+    - "Maintain field sanitation."
+    - "Encourage natural predators."
+    - "Regular inspection."
+
+Deporaus marginatus Pascoe:
+  cause: "Leaf-rolling beetle damaging leaves and reducing photosynthesis."
+  treatment:
+    - "Handpick adults during early infestation."
+    - "Spray recommended contact insecticide."
+    - "Destroy rolled leaves containing larvae."
+  prevention:
+    - "Field sanitation."
+    - "Deep ploughing after harvest."
+    - "Regular crop monitoring."
+
+Chlumetia transversa:
+  cause: "Fruit-boring larvae cause internal fruit damage and premature drop."
+  treatment:
+    - "Apply recommended insecticide during flowering stage."
+    - "Use pheromone traps for monitoring."
+    - "Remove and destroy infested fruits."
+  prevention:
+    - "Orchard sanitation."
+    - "Regular inspection during fruiting."
+    - "Avoid leaving fallen fruits in field."
+
+Mango flat beak leafhopper:
+  cause: "Sap-sucking pest reducing flowering and fruit set in mango."
+  treatment:
+    - "Spray recommended systemic insecticide."
+    - "Use neem oil spray during flowering stage."
+    - "Remove heavily infested shoots."
+  prevention:
+    - "Maintain orchard hygiene."
+    - "Prune regularly."
+    - "Monitor during flowering."
+
+Rhytidodera bowrinii white:
+  cause: "Stem-boring beetle larvae weaken branches and reduce tree productivity."
+  treatment:
+    - "Inject recommended insecticide into bore holes."
+    - "Remove severely infested branches."
+    - "Seal holes after treatment."
+  prevention:
+    - "Maintain tree health through proper pruning."
+    - "Monitor trunk for signs of boring."
+    - "Remove and destroy affected wood."
+
+Sternochetus frigidus:
+  cause: "Mango seed weevil larvae develop inside mango seeds causing internal fruit damage."
+  treatment:
+    - "Collect and destroy infested fruits."
+    - "Apply recommended insecticide during flowering and early fruit stage."
+    - "Hot water treatment of harvested fruits where applicable."
+  prevention:
+    - "Maintain strict orchard sanitation."
+    - "Avoid leaving fallen fruits in the field."
+    - "Regular monitoring during fruit development stage."
+
+Cicadellidae:
+  cause: "Leafhopper family insects that suck sap causing yellowing and reduced plant vigor."
+  treatment:
+    - "Spray recommended systemic insecticide during early infestation."
+    - "Use yellow sticky traps to monitor population."
+    - "Remove heavily infested plant parts."
+  prevention:
+    - "Control weeds that serve as alternate hosts."
+    - "Maintain balanced fertilization."
+    - "Regular field scouting."

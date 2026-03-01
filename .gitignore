@@ -1,0 +1,13 @@
+# Ignore Python and Node environments
+.env
+.venv/
+venv/
+node_modules/
+dist/
+*.log
+__pycache__/
+.DS_Store
+.idea/
+.vscode/
+*.pyc
+uploads/
